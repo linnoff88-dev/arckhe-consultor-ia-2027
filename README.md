@@ -2,11 +2,11 @@
 
 # O que aprender para faturar em 2027: de construtor a consultor
 
-Vídeo explicativo com avatar e voz do Nei Maldaner (ARCKHÉ AI), produzido com o [Explicavideos v2](https://linnoff88-dev.github.io/arckhe-consultor-ia-2027/guia/).
+Vídeo explicativo com avatar e voz do Nei Maldaner (ARCKHÉ AI), produzido com o [Explicavideos v2](https://linnoff88-dev.github.io/arckhe-consultor-ia-2027/).
 
 **Assistir:** https://linnoff88-dev.github.io/arckhe-consultor-ia-2027/videos/
 
 - `roteiro/pt.json`: fala e cenas
-- Publicador: `scripts/publica.py` do repo [gestor-de-agentes](https://github.com/linnoff88-dev/gestor-de-agentes)
+- Publicador: `scripts/publica.py` do repo [gestor-de-agentes](https://github.com/linnoff88-dev/arckhe-gestor-de-agentes)
 
-Conteúdo aberto e gratuito. Para começar: [OSWork](https://linnoff88-dev.github.io/arckhe-consultor-ia-2027/oswork/) · [Gestão de Agentes — os 7 princípios](https://linnoff88-dev.github.io/arckhe-consultor-ia-2027/curso-7pa/) · [Gestão de IA e Agentes](https://linnoff88-dev.github.io/arckhe-consultor-ia-2027/gestao-ia/).
+Conteúdo aberto e gratuito. Para começar: [OSWork](https://linnoff88-dev.github.io/arckhe-consultor-ia-2027/) · [Gestão de Agentes — os 7 princípios](https://linnoff88-dev.github.io/arckhe-consultor-ia-2027/) · [Gestão de IA e Agentes](https://linnoff88-dev.github.io/arckhe-consultor-ia-2027/).
