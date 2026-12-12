@@ -1,17 +1,17 @@
 [
  {
   "chapter": "Abertura",
-  "title": "Construir nêÂ£o vai bastar",
+  "title": "Construir não vai bastar",
   "kind": "hook",
   "labels": [
-   "construir automaêÂ§êÂ£o e agente",
-   "2027: sozinho nêÂ£o paga as contas",
+   "construir automação e agente",
+   "2027: sozinho não paga as contas",
    "o cliente tem o mesmo agente",
-   "nêÂ£o êÂ© mais uma ferramenta"
+   "não é mais uma ferramenta"
   ],
-  "takeaway": "Construir sozinho nêÂ£o deve sustentar o profissional de IA em 2027.",
-  "source": "https://ARCKHê AI",
-  "speech": "Se vocêÂª trabalha com IA ou com desenvolvimento e vive de construir automaêÂ§êÂ£o e agente, eu tenho uma notêÂ­cia. Em 2027, isso sozinho nêÂ£o deve pagar as suas contas como paga hoje. NêÂ£o porque o trabalho vai acabar. Mas porque o agente vai fazer boa parte dele. E o seu cliente vai ter acesso ao mesmo agente. EntêÂ£o neste vêÂ­deo eu quero falar do que eu acho que vocêÂª precisa aprender agora para continuar faturando. E nêÂ£o êÂ© mais uma ferramenta."
+  "takeaway": "Construir sozinho não deve sustentar o profissional de IA em 2027.",
+  "source": "https://linnoff88-dev.github.io/arckhe-consultor-ia-2027/arckhe-consultor-ia-2027",
+  "speech": "Se você trabalha com IA ou com desenvolvimento e vive de construir automação e agente, eu tenho uma notícia. Em 2027, isso sozinho não deve pagar as suas contas como paga hoje. Não porque o trabalho vai acabar. Mas porque o agente vai fazer boa parte dele. E o seu cliente vai ter acesso ao mesmo agente. Então neste vídeo eu quero falar do que eu acho que você precisa aprender agora para continuar faturando. E não é mais uma ferramenta."
  },
  {
   "chapter": "O problema",
@@ -23,11 +23,11 @@
    "fluxo",
    "prompt",
    "construir = commodity",
-   "leilêÂ£o contra uma assinatura"
+   "leilão contra uma assinatura"
   ],
-  "takeaway": "Quando todo mundo consegue construir, construir vira commodity e êÂ© disputado no preêÂ§o.",
-  "source": "https://ARCKHê AI",
-  "speech": "Pense no seu trabalho hoje. Briefing, conectar a API, montar o fluxo, ajustar o prompt, entregar. Grande parte disso o agente jêÂ¡ faz. E faz melhor a cada geraêÂ§êÂ£o de modelos. Quando todo mundo consegue construir, construir vira commodity. E commodity êÂ© disputada no preêÂ§o. Se a sua proposta êÂ© ê¢â¬Åeu construo o seu agenteê¢â¬Â, vocêÂª estêÂ¡ entrando num leilêÂ£o contra o preêÂ§o de uma assinatura."
+  "takeaway": "Quando todo mundo consegue construir, construir vira commodity e é disputado no preço.",
+  "source": "https://linnoff88-dev.github.io/arckhe-consultor-ia-2027/arckhe-consultor-ia-2027",
+  "speech": "Pense no seu trabalho hoje. Briefing, conectar a API, montar o fluxo, ajustar o prompt, entregar. Grande parte disso o agente já faz. E faz melhor a cada geração de modelos. Quando todo mundo consegue construir, construir vira commodity. E commodity é disputada no preço. Se a sua proposta é “eu construo o seu agente”, você está entrando num leilão contra o preço de uma assinatura."
  },
  {
   "chapter": "O problema",
@@ -37,31 +37,31 @@
    "o que fazer",
    "qual processo primeiro",
    "o que vale automatizar",
-   "onde estêÂ¡ o risco",
-   "estêÂ¡ funcionando de verdade?",
-   "quatro papêÂ©is"
+   "onde está o risco",
+   "está funcionando de verdade?",
+   "quatro papéis"
   ],
-  "takeaway": "O cliente continua pagando por saber o que fazer, e nêÂ£o por construir.",
-  "source": "https://ARCKHê AI",
-  "speech": "Mas tem uma coisa que o cliente nêÂ£o resolve sozinho, mesmo com o melhor agente do mundo. Saber o que fazer. Qual processo mexer primeiro. O que vale automatizar e o que nêÂ£o vale. Onde estêÂ¡ o risco. E se o que foi feito estêÂ¡ funcionando de verdade. êâ° aêÂ­ que estêÂ¡ o dinheiro de 2027. E eu vejo quatro papêÂ©is."
+  "takeaway": "O cliente continua pagando por saber o que fazer, e não por construir.",
+  "source": "https://linnoff88-dev.github.io/arckhe-consultor-ia-2027/arckhe-consultor-ia-2027",
+  "speech": "Mas tem uma coisa que o cliente não resolve sozinho, mesmo com o melhor agente do mundo. Saber o que fazer. Qual processo mexer primeiro. O que vale automatizar e o que não vale. Onde está o risco. E se o que foi feito está funcionando de verdade. É aí que está o dinheiro de 2027. E eu vejo quatro papéis."
  },
  {
-  "chapter": "Quatro papêÂ©is",
+  "chapter": "Quatro papéis",
   "title": "Papel 1: consultor",
   "kind": "steps",
   "labels": [
    "1. consultor",
    "mapear o processo",
-   "pessoa, agente, automaêÂ§êÂ£o",
+   "pessoa, agente, automação",
    "o que deve deixar de existir",
-   "diagnêÂ³stico + plano"
+   "diagnóstico + plano"
   ],
-  "takeaway": "Consultor comeêÂ§a pelo processo do cliente, nêÂ£o pela ferramenta.",
-  "source": "https://ARCKHê AI",
-  "speech": "O primeiro êÂ© o de consultor. Em vez de comeêÂ§ar pela ferramenta, vocêÂª comeêÂ§a pelo processo do cliente. Entra, mapeia, entende o que entra, quem decide, quem executa, onde estêÂ¡ o desperdêÂ­cio. E entrega um diagnêÂ³stico e um plano: isto fica com a pessoa, isto vai para um agente, isto continua sendo automaêÂ§êÂ£o tradicional, e isto deveria deixar de existir. Isso êÂ© o mais difêÂ­cil de automatizar, porque exige entender o negêÂ³cio, nêÂ£o sêÂ³ a tecnologia."
+  "takeaway": "Consultor começa pelo processo do cliente, não pela ferramenta.",
+  "source": "https://linnoff88-dev.github.io/arckhe-consultor-ia-2027/arckhe-consultor-ia-2027",
+  "speech": "O primeiro é o de consultor. Em vez de começar pela ferramenta, você começa pelo processo do cliente. Entra, mapeia, entende o que entra, quem decide, quem executa, onde está o desperdício. E entrega um diagnóstico e um plano: isto fica com a pessoa, isto vai para um agente, isto continua sendo automação tradicional, e isto deveria deixar de existir. Isso é o mais difícil de automatizar, porque exige entender o negócio, não só a tecnologia."
  },
  {
-  "chapter": "Quatro papêÂ©is",
+  "chapter": "Quatro papéis",
   "title": "Papel 2: quem acompanha",
   "kind": "compare",
   "labels": [
@@ -71,37 +71,37 @@
    "parceiro = recorrente"
   ],
   "takeaway": "Quem acompanha vira parceiro; construtor tem projeto que acaba.",
-  "source": "https://ARCKHê AI",
-  "speech": "O segundo êÂ© acompanhar o cliente. Projeto de IA nêÂ£o termina na entrega. O modelo muda, o agente muda, o processo muda. Quem acompanha o cliente mêÂªs a mêÂªs, ajusta o contexto, revêÂª as regras e mede o resultado vira parceiro. E parceiro tem contrato recorrente. Construtor tem projeto que acaba."
+  "source": "https://linnoff88-dev.github.io/arckhe-consultor-ia-2027/arckhe-consultor-ia-2027",
+  "speech": "O segundo é acompanhar o cliente. Projeto de IA não termina na entrega. O modelo muda, o agente muda, o processo muda. Quem acompanha o cliente mês a mês, ajusta o contexto, revê as regras e mede o resultado vira parceiro. E parceiro tem contrato recorrente. Construtor tem projeto que acaba."
  },
  {
-  "chapter": "Quatro papêÂ©is",
+  "chapter": "Quatro papéis",
   "title": "Papel 3: mentor",
   "kind": "concept",
   "labels": [
    "3. mentor",
    "ensinar em vez de fazer",
-   "contexto, limites, avaliaêÂ§êÂ£o",
-   "referêÂªncia na empresa"
+   "contexto, limites, avaliação",
+   "referência na empresa"
   ],
   "takeaway": "O mentor faz o cliente ficar bom com agentes.",
-  "source": "https://linnoff88-dev.github.io/arckhe-consultor-ia-2027/
-  "speech": "O terceiro êÂ© o de mentor. O seu cliente vai querer usar agentes ele mesmo. VocêÂª pode lutar contra isso, ou pode ensinar. O mentor ensina o gestor e a equipe a trabalhar com agentes: dar contexto, delegar, definir limites, avaliar. Em vez de fazer por ele, vocêÂª faz ele ficar bom. E quem ensina vira a referêÂªncia dentro da empresa."
+  "source": "https://linnoff88-dev.github.io/arckhe-consultor-ia-2027/curso-7pa/",
+  "speech": "O terceiro é o de mentor. O seu cliente vai querer usar agentes ele mesmo. Você pode lutar contra isso, ou pode ensinar. O mentor ensina o gestor e a equipe a trabalhar com agentes: dar contexto, delegar, definir limites, avaliar. Em vez de fazer por ele, você faz ele ficar bom. E quem ensina vira a referência dentro da empresa."
  },
  {
-  "chapter": "Quatro papêÂ©is",
+  "chapter": "Quatro papéis",
   "title": "Papel 4: auditor",
   "kind": "concept",
   "labels": [
    "4. auditor",
    "autonomia demais?",
-   "dados que nêÂ£o deveria?",
+   "dados que não deveria?",
    "quem aprovou?",
-   "bom ou sêÂ³ parece bom?"
+   "bom ou só parece bom?"
   ],
-  "takeaway": "Auditar agentes êÂ© revisar processo, risco e resultado.",
-  "source": "https://eventos.ARCKHê.pro/gestao-ia/",
-  "speech": "E o quarto êÂ© um papel que quase ninguêÂ©m estêÂ¡ ocupando ainda: auditor. Quando a empresa tiver dezenas de agentes rodando, alguêÂ©m precisa olhar. O que esse agente pode fazer? Ele tem autonomia demais? EstêÂ¡ usando dados que nêÂ£o deveria? Quem aprovou essa decisêÂ£o? O resultado estêÂ¡ bom, ou sêÂ³ parece bom? Auditar agentes êÂ© revisar processo, risco e resultado. E aqui a sua bagagem têÂ©cnica vira vantagem: vocêÂª sabe onde o agente costuma errar."
+  "takeaway": "Auditar agentes é revisar processo, risco e resultado.",
+  "source": "https://eventos.https://linnoff88-dev.github.io/arckhe-consultor-ia-2027/gestao-ia/",
+  "speech": "E o quarto é um papel que quase ninguém está ocupando ainda: auditor. Quando a empresa tiver dezenas de agentes rodando, alguém precisa olhar. O que esse agente pode fazer? Ele tem autonomia demais? Está usando dados que não deveria? Quem aprovou essa decisão? O resultado está bom, ou só parece bom? Auditar agentes é revisar processo, risco e resultado. E aqui a sua bagagem técnica vira vantagem: você sabe onde o agente costuma errar."
  },
  {
   "chapter": "O que aprender",
@@ -109,29 +109,29 @@
   "kind": "steps",
   "labels": [
    "1. processos",
-   "2. gestêÂ£o de agentes",
-   "3. o negêÂ³cio do cliente",
-   "4. comunicaêÂ§êÂ£o",
-   "5. avaliaêÂ§êÂ£o",
-   "nenhum êÂ© ferramenta"
+   "2. gestão de agentes",
+   "3. o negócio do cliente",
+   "4. comunicação",
+   "5. avaliação",
+   "nenhum é ferramenta"
   ],
-  "takeaway": "Processos, gestêÂ£o de agentes, negêÂ³cio, comunicaêÂ§êÂ£o e avaliaêÂ§êÂ£o: nenhum êÂ© ferramenta.",
-  "source": "https://linnoff88-dev.github.io/arckhe-consultor-ia-2027/
-  "speech": "EntêÂ£o, o que aprender agora? Primeiro: processos. Como mapear, medir e redesenhar um processo. Segundo: gestêÂ£o de agentes. Objetivo, contexto, ferramentas, autonomia, avaliaêÂ§êÂ£o e supervisêÂ£o. Terceiro: o negêÂ³cio do cliente. Escolha um setor e entenda ele a fundo. Quarto: comunicaêÂ§êÂ£o. Saber explicar, ensinar e convencer um gestor que nêÂ£o êÂ© têÂ©cnico. E quinto: avaliaêÂ§êÂ£o. Saber dizer, com critêÂ©rio, se um agente estêÂ¡ entregando ou nêÂ£o. Repare que nenhum desses itens êÂ© uma ferramenta."
+  "takeaway": "Processos, gestão de agentes, negócio, comunicação e avaliação: nenhum é ferramenta.",
+  "source": "https://linnoff88-dev.github.io/arckhe-consultor-ia-2027/curso-7pa/",
+  "speech": "Então, o que aprender agora? Primeiro: processos. Como mapear, medir e redesenhar um processo. Segundo: gestão de agentes. Objetivo, contexto, ferramentas, autonomia, avaliação e supervisão. Terceiro: o negócio do cliente. Escolha um setor e entenda ele a fundo. Quarto: comunicação. Saber explicar, ensinar e convencer um gestor que não é técnico. E quinto: avaliação. Saber dizer, com critério, se um agente está entregando ou não. Repare que nenhum desses itens é uma ferramenta."
  },
  {
   "chapter": "O que aprender",
-  "title": "A têÂ©cnica muda de lugar",
+  "title": "A técnica muda de lugar",
   "kind": "compare",
   "labels": [
-   "antes: têÂ©cnica = produto",
-   "agora: têÂ©cnica = credibilidade",
+   "antes: técnica = produto",
+   "agora: técnica = credibilidade",
    "diagnosticar e orientar",
    "auditar"
   ],
-  "takeaway": "A bagagem têÂ©cnica nêÂ£o perde valor: muda de lugar.",
-  "source": "https://ARCKHê AI",
-  "speech": "E nêÂ£o, a sua bagagem têÂ©cnica nêÂ£o perde o valor. Ela muda de lugar. Antes ela era o produto. Agora ela êÂ© o que te dêÂ¡ credibilidade para diagnosticar, orientar e auditar. VocêÂª nêÂ£o precisa mais ser o melhor construtor. Precisa ser quem entende o suficiente da têÂ©cnica para decidir bem e explicar bem."
+  "takeaway": "A bagagem técnica não perde valor: muda de lugar.",
+  "source": "https://linnoff88-dev.github.io/arckhe-consultor-ia-2027/arckhe-consultor-ia-2027",
+  "speech": "E não, a sua bagagem técnica não perde o valor. Ela muda de lugar. Antes ela era o produto. Agora ela é o que te dá credibilidade para diagnosticar, orientar e auditar. Você não precisa mais ser o melhor construtor. Precisa ser quem entende o suficiente da técnica para decidir bem e explicar bem."
  },
  {
   "chapter": "Comece esta semana",
@@ -140,27 +140,27 @@
   "labels": [
    "1 cliente ou a sua empresa",
    "1 processo",
-   "diagnêÂ³stico antes de construir",
-   "uma pêÂ¡gina",
-   "jêÂ¡ êÂ© produto de consultoria"
+   "diagnóstico antes de construir",
+   "uma página",
+   "já é produto de consultoria"
   ],
-  "takeaway": "Um diagnêÂ³stico de uma pêÂ¡gina jêÂ¡ êÂ© um produto de consultoria.",
-  "source": "https://linnoff88-dev.github.io/arckhe-consultor-ia-2027/
-  "speech": "Como comeêÂ§ar esta semana? Pegue um cliente, ou a sua prêÂ³pria empresa. Escolha um processo. FaêÂ§a o diagnêÂ³stico antes de construir qualquer coisa: o que entra, quem decide, onde estêÂ¡ o gargalo, o que vai para a pessoa, para o agente, para a automaêÂ§êÂ£o. Escreva isso numa pêÂ¡gina. Esse documento jêÂ¡ êÂ© um produto de consultoria. No ARCKHê ponto club tem o curso de GestêÂ£o de Agentes com os sete princêÂ­pios, e a êÂ¡rea de GestêÂ£o de IA no eventos, tudo aberto. Use como base."
+  "takeaway": "Um diagnóstico de uma página já é um produto de consultoria.",
+  "source": "https://linnoff88-dev.github.io/arckhe-consultor-ia-2027/curso-7pa/",
+  "speech": "Como começar esta semana? Pegue um cliente, ou a sua própria empresa. Escolha um processo. Faça o diagnóstico antes de construir qualquer coisa: o que entra, quem decide, onde está o gargalo, o que vai para a pessoa, para o agente, para a automação. Escreva isso numa página. Esse documento já é um produto de consultoria. No ARCKHÉ AI ponto club tem o curso de Gestão de Agentes com os sete princípios, e a área de Gestão de IA no eventos, tudo aberto. Use como base."
  },
  {
   "chapter": "Fechamento",
   "title": "Fechamento",
   "kind": "cta",
   "labels": [
-   "construtor ê¢â â consultor",
-   "executor ê¢â â mentor",
-   "entregar ê¢â â garantir",
-   "clareza e confianêÂ§a",
-   "ARCKHê AI"
+   "construtor → consultor",
+   "executor → mentor",
+   "entregar → garantir",
+   "clareza e confiança",
+   "https://linnoff88-dev.github.io/arckhe-consultor-ia-2027/arckhe-consultor-ia-2027"
   ],
-  "takeaway": "Em 2027, a diferenêÂ§a estêÂ¡ em quem sabe o que fazer com o agente.",
-  "source": "https://ARCKHê AI",
-  "speech": "Em 2027, o cliente vai ter o mesmo agente que vocêÂª. A diferenêÂ§a vai estar em quem sabe o que fazer com ele. Pare de vender construêÂ§êÂ£o. Comece a vender clareza, acompanhamento, ensino e confianêÂ§a. De construtor para consultor. De executor para mentor. E de quem entrega para quem garante que funciona. Esse êÂ© o profissional de IA que vai faturar em 2027."
+  "takeaway": "Em 2027, a diferença está em quem sabe o que fazer com o agente.",
+  "source": "https://linnoff88-dev.github.io/arckhe-consultor-ia-2027/arckhe-consultor-ia-2027",
+  "speech": "Em 2027, o cliente vai ter o mesmo agente que você. A diferença vai estar em quem sabe o que fazer com ele. Pare de vender construção. Comece a vender clareza, acompanhamento, ensino e confiança. De construtor para consultor. De executor para mentor. E de quem entrega para quem garante que funciona. Esse é o profissional de IA que vai faturar em 2027."
  }
 ]
